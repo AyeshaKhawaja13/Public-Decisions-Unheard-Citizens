@@ -177,3 +177,6 @@ The app uses Groq-hosted instruction-following models configured through
 `GROQ_MODEL`. It does not claim Groq or the model provider is affiliated with
 any Pakistani government authority. Groq API terms and privacy controls apply
 when consent is granted.
+=======
+
+>>>>>>> 14777a9c717c3c72a7bea55dd7df845dd52a18ec
