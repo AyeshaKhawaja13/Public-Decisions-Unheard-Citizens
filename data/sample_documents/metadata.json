@@ -1,0 +1,18 @@
+{
+  "samples": [
+    {
+      "filename": "NCCP 2021.pdf",
+      "title": "National Climate Change Policy 2021",
+      "issuing_authority": "Ministry of Climate Change, Government of Pakistan",
+      "official_source_url": "https://www.mocc.gov.pk/SiteImage/Policy/NCCP%202021.pdf",
+      "publication_date": "October 2021"
+    },
+    {
+      "filename": "NEPDF 2024 (17.12.2024).pdf",
+      "title": "National Education Policy Development Framework 2024",
+      "issuing_authority": "Ministry of Federal Education & Professional Training, Government of Pakistan",
+      "official_source_url": "https://pie.gov.pk/SiteImage/Publication/NEPDF%202024%20%2817.12.2024%29.pdf",
+      "publication_date": "December 2024"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#0a1c30"/><stop offset=".45" stop-color="#1d4262"/><stop offset=".78" stop-color="#6f8fa6"/><stop offset="1" stop-color="#e4c48b"/>
+</linearGradient>
+<linearGradient id="stone" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#b9c4cc"/><stop offset=".5" stop-color="#e8edf0"/><stop offset="1" stop-color="#a9b6c0"/>
+</linearGradient>
+<linearGradient id="shaft" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#9eacb7"/><stop offset=".35" stop-color="#eef2f4"/><stop offset=".7" stop-color="#d3dce2"/><stop offset="1" stop-color="#8d9ca8"/>
+</linearGradient>
+<linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#3b536a"/><stop offset="1" stop-color="#22394f"/>
+</linearGradient>
+<linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#ffd58a" stop-opacity=".0"/><stop offset=".6" stop-color="#ffd58a" stop-opacity=".22"/><stop offset="1" stop-color="#ffd58a" stop-opacity=".5"/>
+</linearGradient>
+<linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#16293b"/><stop offset="1" stop-color="#0a1724"/>
+</linearGradient>
+<radialGradient id="sun" cx=".5" cy=".5" r=".5">
+<stop offset="0" stop-color="#ffe3a8" stop-opacity=".85"/><stop offset="1" stop-color="#ffe3a8" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="1920" height="1080" fill="url(#sky)"/>
+<ellipse cx="960" cy="780" rx="760" ry="330" fill="url(#sun)"/>
+<g fill="#ffffff" fill-opacity=".5"><circle cx="160" cy="90" r="2"/><circle cx="420" cy="170" r="1.6"/><circle cx="700" cy="60" r="2"/><circle cx="1180" cy="110" r="1.8"/><circle cx="1500" cy="70" r="2"/><circle cx="1760" cy="190" r="1.6"/><circle cx="1010" cy="230" r="1.4"/><circle cx="300" cy="300" r="1.4"/></g>
+<g fill="#13283b" fill-opacity=".85">
+<rect x="0" y="720" width="220" height="200"/><rect x="220" y="760" width="150" height="160"/><rect x="1560" y="740" width="170" height="180"/><rect x="1730" y="700" width="190" height="220"/>
+</g>
+<g fill="#ffd58a" fill-opacity=".35"><rect x="30" y="750" width="14" height="22"/><rect x="70" y="750" width="14" height="22"/><rect x="110" y="800" width="14" height="22"/><rect x="1600" y="780" width="14" height="22"/><rect x="1780" y="740" width="14" height="22"/><rect x="1830" y="790" width="14" height="22"/></g>
+
+<!-- dome -->
+<path d="M810 330 A150 150 0 0 1 1110 330 Z" fill="url(#shaft)"/>
+<rect x="940" y="150" width="40" height="40" fill="url(#stone)"/>
+<path d="M950 150 L960 112 L970 150 Z" fill="#c9a24b"/>
+<rect x="790" y="326" width="340" height="14" fill="url(#stone)"/>
+
+<!-- main block -->
+<rect x="500" y="340" width="920" height="170" fill="url(#wall)"/>
+<!-- pediment -->
+<path d="M470 508 L960 300 L1450 508 Z" fill="url(#stone)"/>
+<path d="M540 490 L960 326 L1380 490 Z" fill="#3b536a"/>
+<g transform="translate(960 440)" stroke="#e9d9a8" stroke-width="5" fill="none" stroke-linecap="round" opacity=".9">
+<line x1="0" y1="-60" x2="0" y2="30"/><line x1="-70" y1="-40" x2="70" y2="-40"/>
+<path d="M-70 -40 L-92 -2 H-48 Z"/><path d="M70 -40 L48 -2 H92 Z"/>
+<line x1="-30" y1="30" x2="30" y2="30"/>
+</g>
+<!-- entablature -->
+<rect x="500" y="490" width="920" height="16" fill="url(#stone)"/>
+<rect x="490" y="506" width="940" height="22" fill="#c5d0d8"/>
+<rect x="500" y="528" width="920" height="370" fill="#17293b"/>
+<rect x="591.1428571428571" y="540" width="52" height="352" fill="url(#glow)"/>
+<rect x="705.4285714285714" y="540" width="52" height="352" fill="url(#glow)"/>
+<rect x="819.7142857142857" y="540" width="52" height="352" fill="url(#glow)"/>
+<rect x="934.0" y="540" width="52" height="352" fill="url(#glow)"/>
+<rect x="1048.2857142857142" y="540" width="52" height="352" fill="url(#glow)"/>
+<rect x="1162.5714285714287" y="540" width="52" height="352" fill="url(#glow)"/>
+<rect x="1276.857142857143" y="540" width="52" height="352" fill="url(#glow)"/>
+<!-- doorway -->
+<rect x="900" y="640" width="120" height="255" fill="#0c1a28"/>
+<path d="M900 640 A60 60 0 0 1 1020 640 Z" fill="#0c1a28"/>
+<rect x="910" y="650" width="100" height="245" fill="#ffd58a" fill-opacity=".28"/>
+<g>
+<rect x="533.0" y="505" width="54" height="22" fill="url(#stone)"/>
+<rect x="539.0" y="527" width="42" height="368" fill="url(#shaft)"/>
+<rect x="533.0" y="895" width="54" height="20" fill="url(#stone)"/>
+<g stroke="#0b1d30" stroke-opacity=".18" stroke-width="2"><line x1="550.0" y1="530" x2="550.0" y2="893"/><line x1="560.0" y1="530" x2="560.0" y2="893"/><line x1="570.0" y1="530" x2="570.0" y2="893"/></g>
+</g>
+<g>
+<rect x="647.2857142857143" y="505" width="54" height="22" fill="url(#stone)"/>
+<rect x="653.2857142857143" y="527" width="42" height="368" fill="url(#shaft)"/>
+<rect x="647.2857142857143" y="895" width="54" height="20" fill="url(#stone)"/>
+<g stroke="#0b1d30" stroke-opacity=".18" stroke-width="2"><line x1="664.2857142857143" y1="530" x2="664.2857142857143" y2="893"/><line x1="674.2857142857143" y1="530" x2="674.2857142857143" y2="893"/><line x1="684.2857142857143" y1="530" x2="684.2857142857143" y2="893"/></g>
+</g>
+<g>
+<rect x="761.5714285714286" y="505" width="54" height="22" fill="url(#stone)"/>
+<rect x="767.5714285714286" y="527" width="42" height="368" fill="url(#shaft)"/>
+<rect x="761.5714285714286" y="895" width="54" height="20" fill="url(#stone)"/>
+<g stroke="#0b1d30" stroke-opacity=".18" stroke-width="2"><line x1="778.5714285714286" y1="530" x2="778.5714285714286" y2="893"/><line x1="788.5714285714286" y1="530" x2="788.5714285714286" y2="893"/><line x1="798.5714285714286" y1="530" x2="798.5714285714286" y2="893"/></g>
+</g>
+<g>
+<rect x="875.8571428571429" y="505" width="54" height="22" fill="url(#stone)"/>
+<rect x="881.8571428571429" y="527" width="42" height="368" fill="url(#shaft)"/>
+<rect x="875.8571428571429" y="895" width="54" height="20" fill="url(#stone)"/>
+<g stroke="#0b1d30" stroke-opacity=".18" stroke-width="2"><line x1="892.8571428571429" y1="530" x2="892.8571428571429" y2="893"/><line x1="902.8571428571429" y1="530" x2="902.8571428571429" y2="893"/><line x1="912.8571428571429" y1="530" x2="912.8571428571429" y2="893"/></g>
+</g>
+<g>
+<rect x="990.1428571428571" y="505" width="54" height="22" fill="url(#stone)"/>
+<rect x="996.1428571428571" y="527" width="42" height="368" fill="url(#shaft)"/>
+<rect x="990.1428571428571" y="895" width="54" height="20" fill="url(#stone)"/>
+<g stroke="#0b1d30" stroke-opacity=".18" stroke-width="2"><line x1="1007.1428571428571" y1="530" x2="1007.1428571428571" y2="893"/><line x1="1017.1428571428571" y1="530" x2="1017.1428571428571" y2="893"/><line x1="1027.142857142857" y1="530" x2="1027.142857142857" y2="893"/></g>
+</g>
+<g>
+<rect x="1104.4285714285716" y="505" width="54" height="22" fill="url(#stone)"/>
+<rect x="1110.4285714285716" y="527" width="42" height="368" fill="url(#shaft)"/>
+<rect x="1104.4285714285716" y="895" width="54" height="20" fill="url(#stone)"/>
+<g stroke="#0b1d30" stroke-opacity=".18" stroke-width="2"><line x1="1121.4285714285716" y1="530" x2="1121.4285714285716" y2="893"/><line x1="1131.4285714285716" y1="530" x2="1131.4285714285716" y2="893"/><line x1="1141.4285714285716" y1="530" x2="1141.4285714285716" y2="893"/></g>
+</g>
+<g>
+<rect x="1218.7142857142858" y="505" width="54" height="22" fill="url(#stone)"/>
+<rect x="1224.7142857142858" y="527" width="42" height="368" fill="url(#shaft)"/>
+<rect x="1218.7142857142858" y="895" width="54" height="20" fill="url(#stone)"/>
+<g stroke="#0b1d30" stroke-opacity=".18" stroke-width="2"><line x1="1235.7142857142858" y1="530" x2="1235.7142857142858" y2="893"/><line x1="1245.7142857142858" y1="530" x2="1245.7142857142858" y2="893"/><line x1="1255.7142857142858" y1="530" x2="1255.7142857142858" y2="893"/></g>
+</g>
+<g>
+<rect x="1333.0" y="505" width="54" height="22" fill="url(#stone)"/>
+<rect x="1339.0" y="527" width="42" height="368" fill="url(#shaft)"/>
+<rect x="1333.0" y="895" width="54" height="20" fill="url(#stone)"/>
+<g stroke="#0b1d30" stroke-opacity=".18" stroke-width="2"><line x1="1350.0" y1="530" x2="1350.0" y2="893"/><line x1="1360.0" y1="530" x2="1360.0" y2="893"/><line x1="1370.0" y1="530" x2="1370.0" y2="893"/></g>
+</g>
+<!-- steps -->
+<rect x="520" y="915" width="880" height="16" fill="#c5d0d8"/>
+<rect x="490" y="931" width="940" height="16" fill="#b2bec8"/>
+<rect x="460" y="947" width="1000" height="18" fill="#9eacb7"/>
+<rect x="430" y="965" width="1060" height="20" fill="#8896a2"/>
+<rect x="0" y="985" width="1920" height="95" fill="url(#ground)"/>
+<!-- lamps -->
+<g fill="#13283b"><rect x="345" y="800" width="8" height="185"/><rect x="1567" y="800" width="8" height="185"/></g>
+<circle cx="349" cy="792" r="12" fill="#ffe3a8"/><circle cx="1571" cy="792" r="12" fill="#ffe3a8"/>
+<circle cx="349" cy="792" r="48" fill="url(#sun)" opacity=".7"/><circle cx="1571" cy="792" r="48" fill="url(#sun)" opacity=".7"/>
+</svg>
